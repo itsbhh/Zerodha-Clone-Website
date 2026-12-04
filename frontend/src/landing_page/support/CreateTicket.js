@@ -116,4 +116,8 @@ function CreateTicket() {
           </a>
           <br />
         </div>
-       
+        <div className="col-4 p-5 mt-2 mb-2">
+          <h4 className="">
+            <i class="fa fa-plus-circle" aria-hidden="true"></i> Account Opening
+          </h4>
+        
